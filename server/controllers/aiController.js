@@ -42,7 +42,7 @@ export const generateArticle = async (req, res) => {
     console.log("Validated maxTokens:", maxTokens);
 
    
-    const model = AI.getGenerativeModel({ model: "gemini-2.5-flash" });
+    const model = AI.getGenerativeModel({ model: "gemini-3.8-flash" });
 
 
     const result = await model.generateContent({
@@ -108,7 +108,7 @@ export const generateBlogTitle = async (req, res) => {
     }
 
     
-    const model = AI.getGenerativeModel({ model: "gemini-2.5-flash" });
+    const model = AI.getGenerativeModel({ model: "gemini-3.8-flash" });
 
     const result = await model.generateContent({
       contents: [
@@ -317,7 +317,7 @@ export const resumeReview = async (req, res) => {
 
     const prompt = `Review the following resume and provide constructive feedback on its strengths, weaknesses, and areas for improvement. Resume content:\n\n${pdfData.text}`;
 
-    const model = AI.getGenerativeModel({ model: "gemini-1.5-flash" });
+    const model = AI.getGenerativeModel({ model: "gemini-3.8-flash" });
 
     const result = await model.generateContent({
       contents: [
