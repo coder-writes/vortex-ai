@@ -80,9 +80,9 @@ const Community = () => {
     }
   }, [user, fetchCreations]);
   return !loading ? (
-    <div className="flex-1 h-full flex flex-col gap-4 p-6">
+    <div className="flex min-h-full flex-col gap-4 p-6">
       Creations
-      <div className="bg-white h-full w-full rounded-xl overflow-y-scroll">
+      <div className="w-full flex-1 rounded-xl bg-white">
         {creations.map((creation, index) => (
           <div
             key={index}

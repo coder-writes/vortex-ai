@@ -40,7 +40,7 @@ const BlogTitles = () => {
   };
 
   return (
-    <div className="h-full overflow-y-scroll p-6 flex items-start flex-wrap gap-4 text-slate-700">
+    <div className="p-6 flex items-start flex-wrap gap-4 text-slate-700">
       {/* left */}
       <form
         onSubmit={onSubmitHandler}
@@ -89,28 +89,30 @@ const BlogTitles = () => {
           <Hash className="w-5 h-5 text-[#8E37EB]" />
           <h1 className="text-xl font-semibold">Generated Title</h1>
         </div>
-        <div className="flex-1 flex justify-center items-center">
-          {loading && !content ? (
-            <DotLottieReact
-              src="https://lottie.host/0ca9f0ce-9fa7-4a61-9f17-25df95e24d99/ZhqVXlumpD.lottie"
-              loop
-              autoplay
-            />
-          ) : !content ? (
-            <div className="text-sm flex flex-col items-center gap-5 text-gray-400">
-              <Hash className="w-9 h-9" />
-              <p>
-                Enter a keyword and pick a category to instantly generate a unique blog title using AI. Your generated blog title will appear here!
-              </p>
+        {content ? (
+          <div className="mt-3 text-sm text-slate-600">
+            <div className="reset-tw">
+              <Markdown>{content}</Markdown>
             </div>
-          ) : (
-            <div className="mt-3 w-full flex justify-center items-center h-full overflow-y-scroll text-sm text-slate-600">
-              <div className="reset-tw text-center">
-                <Markdown>{content}</Markdown>
+          </div>
+        ) : (
+          <div className="flex-1 flex justify-center items-center">
+            {loading ? (
+              <DotLottieReact
+                src="https://lottie.host/0ca9f0ce-9fa7-4a61-9f17-25df95e24d99/ZhqVXlumpD.lottie"
+                loop
+                autoplay
+              />
+            ) : (
+              <div className="text-sm flex flex-col items-center gap-5 text-gray-400">
+                <Hash className="w-9 h-9" />
+                <p>
+                  Enter a keyword and pick a category to instantly generate a unique blog title using AI. Your generated blog title will appear here!
+                </p>
               </div>
-            </div>
-          )}
-        </div>
+            )}
+          </div>
+        )}
       </div>
     </div>
   );

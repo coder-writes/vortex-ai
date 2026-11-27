@@ -34,7 +34,7 @@ const Dashboard = () => {
   }, []);
 
   return (
-    <div className="h-full overflow-y-scroll p-6">
+    <div className="flex min-h-full flex-col p-6">
       <div className="flex justify-start gap-4 flex-wrap">
         <div className="flex justify-between items-center w-72 p-4 px-6 bg-white rounded-xl border border-gray-200">
           <div className="text-slate-600">
@@ -63,7 +63,7 @@ const Dashboard = () => {
 
       {
         loading ? (
-          <div className="flex justify-center items-center h-3/4">
+          <div className="flex flex-1 justify-center items-center">
             <div className="animate-spin rounded-full h-11 w-11 border-3 border-purple-500 border-t-transparent">
 
             </div>

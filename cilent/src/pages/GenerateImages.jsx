@@ -45,7 +45,7 @@ const GenerateImages = () => {
   };
 
   return (
-    <div className="h-full overflow-y-auto p-6 flex flex-wrap gap-4 text-slate-700">
+    <div className="min-h-full p-6 flex flex-wrap gap-4 text-slate-700">
       {/* Left form */}
       <form
         onSubmit={onSubmitHandler}

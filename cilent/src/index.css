@@ -13,6 +13,18 @@
   all: revert !important;
 }
 
+.reset-tw {
+  overflow-wrap: anywhere !important;
+}
+
+.reset-tw pre {
+  overflow-x: auto !important;
+}
+
+.reset-tw img {
+  max-width: 100% !important;
+}
+
 .cl-drawerRoot{
   z-index: 10;
 }

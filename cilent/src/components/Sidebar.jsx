@@ -30,11 +30,11 @@ const Sidebar = ({ sidebar, setSidebar }) => {
 
   return (
     <div
-      className={`w-60 bg-white border-r border-gray-200 flex-shrink-0 max-sm:fixed top-14 bottom-0 z-20 h-full ${
+      className={`w-60 bg-white border-r border-gray-200 flex-shrink-0 overflow-y-auto max-sm:fixed top-14 bottom-0 z-20 ${
         sidebar ? "translate-x-0" : "max-sm:-translate-x-full"
       } transition-transform duration-300 ease-in-out`}
     >
-      <div className="h-full flex flex-col justify-between">
+      <div className="min-h-full flex flex-col justify-between">
         {/* Atas: Menu dan user */}
         <div className="my-7 w-full px-4 text-center">
           <img

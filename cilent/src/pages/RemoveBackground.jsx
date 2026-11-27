@@ -34,7 +34,7 @@ const RemoveBackground = () => {
     setLoading(false);
   };
   return (
-    <div className="h-full overflow-y-scroll p-6 flex items-center justify-center flex-wrap gap-4 text-slate-700">
+    <div className="min-h-full p-6 flex items-center justify-center flex-wrap gap-4 text-slate-700">
         <form
           onSubmit={onSubmitHandler}
           action=""
